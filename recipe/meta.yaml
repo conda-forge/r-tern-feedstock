@@ -3,7 +3,7 @@
 
 package:
   name: r-tern
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b9698e9637a4e59b1d522fd4fd25defa4f47eac4047edc2907178e3d62625451
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
